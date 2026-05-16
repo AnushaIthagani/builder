@@ -9,3 +9,4 @@ public class BsgatedApplication {
 		SpringApplication.run(BsgatedApplication.class, args);
 	}
 }
+
